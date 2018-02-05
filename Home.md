@@ -1,2 +1,2 @@
-### Welcome to the JS-study wiki!
+이혜원
 
