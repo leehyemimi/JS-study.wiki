@@ -1,1 +1,1 @@
-> Welcome to the JS-study wiki!
+### Welcome to the JS-study wiki!
